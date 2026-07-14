@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "rekomendasi_lokasi",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "luas_km2": 14.036826338845586, "keterangan": "Kandidat lokasi faskes baru (area gap terbesar)" }, "geometry": { "type": "Point", "coordinates": [ 106.810983951274849, -6.655673407216961 ] } },
+{ "type": "Feature", "properties": { "luas_km2": 0.78777514050658359, "keterangan": "Kandidat lokasi faskes baru (area gap terbesar)" }, "geometry": { "type": "Point", "coordinates": [ 106.741675915587422, -6.548143988774113 ] } },
+{ "type": "Feature", "properties": { "luas_km2": 0.35405830439096536, "keterangan": "Kandidat lokasi faskes baru (area gap terbesar)" }, "geometry": { "type": "Point", "coordinates": [ 106.802728713214691, -6.543498373950008 ] } },
+{ "type": "Feature", "properties": { "luas_km2": 0.14521806117794447, "keterangan": "Kandidat lokasi faskes baru (area gap terbesar)" }, "geometry": { "type": "Point", "coordinates": [ 106.836543705255778, -6.58021004831865 ] } },
+{ "type": "Feature", "properties": { "luas_km2": 0.12817843186437247, "keterangan": "Kandidat lokasi faskes baru (area gap terbesar)" }, "geometry": { "type": "Point", "coordinates": [ 106.763909068276988, -6.535017382985447 ] } }
+]
+}
